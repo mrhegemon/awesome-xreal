@@ -35,6 +35,7 @@ XREAL (formerly known as Nreal) creates AR glasses that overlay digital content 
 - [XRLinuxDriver](https://github.com/wheaney/XRLinuxDriver) - Linux service for interacting with XR devices including XREAL (344⭐)
 - [nreal_linux_test](https://github.com/alexwilson1/nreal_linux_test) - POC for multiple screens on Linux with NReal Air
 - [AirAPI_Windows](https://github.com/MSmithDev/AirAPI_Windows) - Windows API for XREAL Air glasses (134⭐)
+- [GlassDesk](https://github.com/trinly01/GlassDesk) - Windows spatial multi-monitor workspace: your real desktop as a curved head-tracked wall, a Nebula for Windows alternative
 
 ## Head Tracking & Motion Control
 
